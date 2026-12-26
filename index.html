@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roberto Calderón · Legal Engineer</title>
+<meta name="description" content="Abogado salvadoreño que construye herramientas jurídicas con IA: automatización documental, evaluación de IA legal, agentes y plazos judiciales como código.">
+<style>
+  :root{
+    --bg:#F6F5F1; --panel:#FFFFFF; --ink:#16212B; --muted:#5B6672; --line:#E2E0D8;
+    --accent:#1F3B4D; --accent-2:#2F8F83; --wash:#E6F2EF; --chip:#EEF1F3;
+    --r:14px; --shadow:0 1px 2px rgba(22,33,43,.05),0 12px 30px -20px rgba(22,33,43,.35);
+  }
+  @media (prefers-color-scheme: dark){:root{
+    --bg:#0F161C; --panel:#162029; --ink:#E7ECF0; --muted:#9AA7B2; --line:#26323D;
+    --accent:#9FD3CB; --accent-2:#5CC0B2; --wash:#16302D; --chip:#1E2A34;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 30px -20px rgba(0,0,0,.8);}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+  .mark{font-weight:700;letter-spacing:-.01em}
+  .lang{display:flex;gap:4px;background:var(--chip);border-radius:99px;padding:3px}
+  .lang button{border:0;background:none;color:var(--muted);font:inherit;font-size:13px;padding:5px 12px;border-radius:99px;cursor:pointer}
+  .lang button[aria-pressed="true"]{background:var(--panel);color:var(--ink);box-shadow:var(--shadow)}
+  .hero{padding:48px 0 36px}
+  .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-2);font-weight:600}
+  h1{font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-.025em;margin:12px 0 18px;max-width:18ch}
+  .lead{font-size:19px;color:var(--muted);max-width:62ch;margin:0}
+  .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:38px 0 8px}
+  .fact{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+  .fact b{display:block;font-size:26px;letter-spacing:-.02em}
+  .fact span{font-size:14px;color:var(--muted)}
+  section{padding:34px 0}
+  h2{font-size:26px;letter-spacing:-.015em;margin:0 0 6px}
+  .sub{color:var(--muted);margin:0 0 22px;max-width:70ch}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow)}
+  .card.feat{grid-column:span 2;background:linear-gradient(160deg,var(--wash),var(--panel) 60%)}
+  .kind{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-2)}
+  .card h3{margin:0;font-size:19px;letter-spacing:-.01em}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .proof{font-size:14px;color:var(--ink);border-left:3px solid var(--accent-2);padding-left:10px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:12px;background:var(--chip);border-radius:99px;padding:3px 9px;color:var(--muted)}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
+  .links a{font-size:14px;font-weight:600;text-decoration:none;padding:7px 12px;border-radius:9px;border:1px solid var(--line)}
+  .links a.demo{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+  .how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .how div{border-top:2px solid var(--accent-2);padding-top:14px}
+  .how h3{margin:0 0 6px;font-size:17px}
+  .how p{margin:0;color:var(--muted);font-size:15px}
+  footer{border-top:1px solid var(--line);margin-top:30px;padding:26px 0 40px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  .card > div[lang]{display:contents}
+  [data-lang="en"] [lang="es"], [data-lang="es"] [lang="en"], [data-lang="en"] .card > [lang="es"], [data-lang="es"] .card > [lang="en"]{display:none}
+  @media (max-width:900px){.grid,.how{grid-template-columns:1fr 1fr}.card.feat{grid-column:span 2}.facts{grid-template-columns:1fr 1fr}}
+  @media (max-width:620px){.grid,.how{grid-template-columns:1fr}.card.feat{grid-column:auto}}
+</style>
+</head>
+<body data-lang="es">
+<!--
+  CONFIGURACIÓN: reemplace estos tres valores antes de publicar (ver la guía, paso 5).
+-->
+<script>
+  const CONFIG = {
+    githubUser: "calderonerazoroberto-stack",                        // su usuario de GitHub
+    linkedin:   "https://www.linkedin.com/in/calderonerazo", // su perfil de LinkedIn
+    email:      "calderonerazoroberto@gmail.com",             // correo de contacto profesional
+    lbGames:    "https://lbgames.online/"            // demo en vivo de LB Games; déjelo vacío ("") para ocultar el enlace
+  };
+</script>
+
+<div class="wrap">
+  <header class="top">
+    <div class="mark">Roberto Calderón</div>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-set="es" aria-pressed="true">ES</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="eyebrow"><span lang="es">Abogado · Legal Engineer</span><span lang="en">Lawyer · Legal Engineer</span></div>
+    <h1><span lang="es">Convierto criterio jurídico en herramientas que funcionan.</span><span lang="en">I turn legal judgment into tools that work.</span></h1>
+    <p class="lead">
+      <span lang="es">Abogado de la República de El Salvador y docente de Derecho Mercantil. Construyo y uso en mi práctica automatización documental, agentes de IA, evaluación de textos jurídicos y plazos judiciales como código.</span>
+      <span lang="en">Lawyer admitted in El Salvador and Commercial Law lecturer. I build, and use in my own practice, document automation, AI agents, evaluation of legal text, and court deadlines as code.</span>
+    </p>
+    <div class="cta">
+      <a class="btn primary" href="#proyectos"><span lang="es">Ver proyectos</span><span lang="en">See projects</span></a>
+      <a class="btn" id="lnkIn" href="#">LinkedIn</a>
+      <a class="btn" id="lnkGh" href="#">GitHub</a>
+      <a class="btn" id="lnkMail" href="#"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>10</b><span lang="es">proyectos publicados</span><span lang="en">published projects</span></div>
+      <div class="fact"><b>21</b><span lang="es">propuestas emitidas con mi kit documental</span><span lang="en">proposals issued with my document kit</span></div>
+      <div class="fact"><b>59</b><span lang="es">pruebas automáticas en el núcleo de LexSV</span><span lang="en">automated tests in the LexSV core</span></div>
+      <div class="fact"><b>30</b><span lang="es">trabajos auditados por uso de IA</span><span lang="en">papers audited for AI use</span></div>
+    </div>
+  </div>
+
+  <section id="proyectos">
+    <h2><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
+    <p class="sub"><span lang="es">Todo nace de trabajo real en mi despacho o en mi cátedra. Las versiones públicas usan datos ficticios; las demos se prueban en el navegador sin instalar nada.</span><span lang="en">Everything comes from real work in my practice or my classroom. Public versions use fictitious data; demos run in the browser with nothing to install.</span></p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section>
+    <h2><span lang="es">Cómo trabajo</span><span lang="en">How I work</span></h2>
+    <div class="how">
+      <div><h3><span lang="es">La norma primero</span><span lang="en">The rule comes first</span></h3><p><span lang="es">Cada regla del código cita su artículo y se verifica contra el texto vigente. Si una fuente no se encuentra, la herramienta lo dice.</span><span lang="en">Every rule in the code cites its article and is checked against the law in force. If a source is not found, the tool says so.</span></p></div>
+      <div><h3><span lang="es">Probar, no suponer</span><span lang="en">Test, don't assume</span></h3><p><span lang="es">Pruebas automáticas para los cálculos, casos de prueba para los agentes e intervalos de confianza para las conclusiones.</span><span lang="en">Automated tests for calculations, test cases for agents and confidence intervals for conclusions.</span></p></div>
+      <div><h3><span lang="es">El abogado decide</span><span lang="en">The lawyer decides</span></h3><p><span lang="es">La IA propone y documenta su razonamiento; la decisión y la responsabilidad profesional quedan en la persona.</span><span lang="en">AI proposes and shows its reasoning; the decision and the professional responsibility stay with the person.</span></p></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Roberto Calderón · <span lang="es">Abogado de la República de El Salvador</span><span lang="en">Lawyer, Republic of El Salvador</span></span>
+    <span lang="es">El contenido de las demos es ficticio y no constituye asesoría legal.</span>
+    <span lang="en">Demo content is fictitious and is not legal advice.</span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  const P = [
+    {repo:"legal-practice-app-lexsv", feat:true, demo:false,
+     es:{k:"Producto en desarrollo", t:"LexSV: aplicación para abogados salvadoreños", d:"Aplicación de escritorio, móvil y web con un núcleo jurídico compartido. Publico el módulo de calendario judicial y plazos: Semana Santa móvil, vacaciones judiciales y ajustes anuales de la Corte, con cada vencimiento explicado día por día.", p:"Unas 20,800 líneas de TypeScript · 49 pruebas publicadas", link:"Ver caso y código"},
+     en:{k:"Product in development", t:"LexSV: a practice app for Salvadoran lawyers", d:"Desktop, mobile and web app with one shared legal core. I publish the court calendar and deadline module: movable Holy Week, court vacations and annual Supreme Court adjustments, with every due date explained day by day.", p:"About 20,800 lines of TypeScript · 49 published tests", link:"Case study and code"},
+     tags:["TypeScript","Electron","React Native","Vitest"]},
+    {repo:"ai-authorship-reviewer", demo:true,
+     es:{k:"Herramienta · demo", t:"Revisor de autoría con IA", d:"Revisa trabajos de Derecho: criterios generados desde el enunciado, análisis con Claude, verificación de citas, nota sugerida e informes en Word, PDF y PowerPoint.", p:"Nace de una auditoría real de 30 trabajos"},
+     en:{k:"Tool · demo", t:"AI authorship reviewer", d:"Reviews law assignments: criteria built from the brief, Claude-assisted analysis, citation checks, a suggested grade and reports in Word, PDF and PowerPoint.", p:"Born from a real audit of 30 papers"},
+     tags:["Claude","JavaScript","pdf.js"]},
+    {repo:"ai-use-audit-legal-coursework", demo:false,
+     es:{k:"Metodología", t:"Auditoría de uso de IA", d:"Evidencia ordenada por fuerza, citas verificadas contra el texto legal e intervalos de Wilson. El mismo método sirve para evaluar respuestas de IA jurídica.", p:"30 trabajos · resultados agregados"},
+     en:{k:"Method", t:"AI-use audit", d:"Evidence ranked by strength, citations checked against the statute and Wilson intervals. The same method evaluates legal AI output.", p:"30 papers · aggregate results"},
+     tags:["Evaluación","Python","Estadística"]},
+    {repo:"legal-doc-assembly-kit", demo:false, pdf:"salidas/PROP-001-26_Ejemplo_Ficticio.pdf",
+     es:{k:"Automatización", t:"Kit de ensamblaje documental", d:"Un HTML con marcadores genera la propuesta en PDF y en Word editable, con las reglas de honorarios de la firma incorporadas.", p:"21 propuestas emitidas en 2026"},
+     en:{k:"Automation", t:"Document assembly kit", d:"One HTML source with markers produces the proposal as PDF and editable Word, with the firm's fee rules built in.", p:"21 proposals issued in 2026"},
+     tags:["Python","python-docx","Playwright"]},
+    {repo:"legal-agents-el-salvador", demo:false,
+     es:{k:"Agentes", t:"Agentes jurídicos salvadoreños", d:"Un investigador legal con jerarquía de fuentes y regla de \"no localizado\", y una skill para preparar clases, con 13 casos de prueba de comportamiento.", p:"Verificación de vigencia antes de citar"},
+     en:{k:"Agents", t:"Legal agents for El Salvador", d:"A legal researcher with a source hierarchy and a \"not found\" rule, plus a class-preparation skill, with 13 behavioral test cases.", p:"Checks the law is in force before citing"},
+     tags:["Claude","Prompts","Evals"]},
+    {repo:"legal-case-tracker", demo:true,
+     es:{k:"Operación legal · demo", t:"Seguimiento de casos", d:"De la primera consulta al encargo firmado: cifras clave, alertas de casos sin movimiento, agenda sincronizada con Google Calendar e historial de gestiones.", p:"Construido para mi despacho"},
+     en:{k:"Legal ops · demo", t:"Case tracker", d:"From first inquiry to signed engagement: key figures, stale-case alerts, a follow-up agenda synced with Google Calendar and an interaction log.", p:"Built for my own practice"},
+     tags:["JavaScript","MCP","Google Calendar"]},
+    {repo:"daily-control-tower", demo:true,
+     es:{k:"Productividad · demo", t:"Torre de Control", d:"Tablero diario: agenda en vivo, pendientes leídos del calendario, tareas en matriz de Eisenhower o Kanban y biblioteca de prompts.", p:"Conectores con estados de error claros"},
+     en:{k:"Productivity · demo", t:"Daily control tower", d:"Daily board: live agenda, to-dos read from the calendar, tasks in an Eisenhower matrix or Kanban, and a prompt library.", p:"Clear states for every connector error"},
+     tags:["JavaScript","MCP"]},
+    {repo:"regulatory-change-case-study", demo:false,
+     es:{k:"Caso de estudio", t:"Gestión de cambio normativo", d:"Cómo tres reformas se trazaron por un curso completo: 26 archivos revisados, 391 párrafos reescritos y una herramienta que mide el cambio.", p:"Ley de Propiedad Intelectual 2024 y EIRL"},
+     en:{k:"Case study", t:"Regulatory change management", d:"How three legal changes were traced through a full course: 26 files reviewed, 391 paragraphs rewritten, and a tool that measures the change.", p:"2024 IP Law and sole-proprietor LLC"},
+     tags:["Python","Cumplimiento"]},
+    {repo:"legal-learning-games", demo:false, live:"lbGames",
+     es:{k:"Edtech · en vivo", t:"LB Games: Derecho mercantil en juego", d:"Nueve juegos para practicar Derecho Mercantil II, del crucigrama al caso en escalada y al desafío de vigencia. Cada respuesta, acertada o no, muestra su artículo del Código de Comercio.", p:"245 ítems con fundamento, cotejados con la norma", link:"Ver caso"},
+     en:{k:"Edtech · live", t:"LB Games: commercial law as play", d:"Nine games to practise Commercial Law, from crosswords to escalating cases and a validity challenge. Every answer, right or wrong, shows its article of the Commercial Code.", p:"245 items, each with its legal basis", link:"Case study"},
+     tags:["JavaScript","JSON","Netlify","WordPress"]},
+    {repo:"legal-ops-spreadsheets", demo:false,
+     es:{k:"Hojas de cálculo", t:"Diagnóstico de permisos y prospección", d:"48 requisitos para restaurantes y bares con semáforo por frente y hoja de ruta por dependencias, y un registro de prospección con protección de datos.", p:"Reglas jurídicas en fórmulas"},
+     en:{k:"Spreadsheets", t:"Permit diagnostic and prospecting log", d:"48 requirements for restaurants and bars with a traffic light per front and a dependency-ordered plan, plus a prospecting log with data protection built in.", p:"Legal rules in formulas"},
+     tags:["Excel","Legal ops"]}
+  ];
+  const u = CONFIG.githubUser;
+  const code = r => "https://github.com/" + u + "/" + r;
+  const L = {es:{demo:"Probar demo", live:"Jugar en vivo", code:"Código", pdf:"Ver ejemplo PDF"}, en:{demo:"Try the demo", live:"Play it live", code:"Code", pdf:"Sample PDF"}};
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  function card(x){
+    const half = l => {
+      const t = x[l], links = [];
+      if (x.demo) links.push('<a class="demo" href="/' + x.repo + '/">' + L[l].demo + '</a>');
+      if (x.live && CONFIG[x.live]) links.push('<a class="demo" href="' + esc(CONFIG[x.live]) + '" target="_blank" rel="noopener">' + L[l].live + '</a>');
+      if (x.pdf) links.push('<a href="' + code(x.repo) + '/blob/main/' + x.pdf + '">' + L[l].pdf + '</a>');
+      links.push('<a href="' + code(x.repo) + '">' + esc(t.link || L[l].code) + '</a>');
+      return '<div lang="' + l + '">' +
+        '<div class="kind">' + esc(t.k) + '</div><h3>' + esc(t.t) + '</h3><p>' + esc(t.d) + '</p>' +
+        '<div class="proof">' + esc(t.p) + '</div>' +
+        '<div class="tags">' + x.tags.map(g => '<span class="tag">' + esc(g) + '</span>').join('') + '</div>' +
+        '<div class="links">' + links.join('') + '</div></div>';
+    };
+    return '<article class="card' + (x.feat ? ' feat' : '') + '">' + half('es') + half('en') + '</article>';
+  }
+  document.getElementById('grid').innerHTML = P.map(card).join('');
+  document.getElementById('lnkGh').href = "https://github.com/" + u;
+  document.getElementById('lnkIn').href = CONFIG.linkedin;
+  document.getElementById('lnkMail').href = "mailto:" + CONFIG.email;
+  function setLang(l){
+    document.body.dataset.lang = l; document.documentElement.lang = l;
+    document.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.set === l)));
+    try { localStorage.setItem('lang', l); } catch(e) {}
+  }
+  document.querySelectorAll('[data-set]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+  let saved = null; try { saved = localStorage.getItem('lang'); } catch(e) {}
+  setLang(saved || ((navigator.language || 'es').startsWith('es') ? 'es' : 'en'));
+})();
+</script>
+</body>
+</html>
